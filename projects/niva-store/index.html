@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#f7f6f1" />
+  <meta name="description" content="Thoughtful everyday essentials from Niva." />
+  <title>Niva — good things, every day</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components/navbar.css" />
+  <link rel="stylesheet" href="css/components/product-card.css" />
+  <link rel="stylesheet" href="css/components/cart.css" />
+  <link rel="stylesheet" href="css/pages/home.css" />
+  <link rel="stylesheet" href="css/pages/checkout.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <div class="announcement">A little something for your everyday <span>· Free shipping over ₹2,500</span></div>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <a class="logo" href="#home" aria-label="Niva home">niva<span>.</span></a>
+      <nav id="main-nav" aria-label="Main navigation">
+        <a href="#shop" data-nav-category="All">Shop all</a><a href="#shop" data-nav-category="Clothing">Clothing</a><a href="#shop" data-nav-category="Accessories">Accessories</a><a href="#shop" data-nav-category="Home">Home</a>
+      </nav>
+      <div class="nav-actions"><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search" aria-label="Search products" /></label><button id="open-cart" class="bag-button" aria-label="Open shopping bag">♧ <span>Bag</span><b id="cart-count">0</b></button></div>
+    </div>
+  </header>
+
+  <main>
+    <div id="store-view">
+      <section class="hero" id="home"><div class="hero-copy"><p class="eyebrow">A softer sort of everyday</p><h1>Good things.<br /><em>Good days.</em></h1><p>Thoughtfully made pieces for the moments that make up your day.</p><a class="button dark" href="#shop">Find your everyday <span>↗</span></a><small>✳ &nbsp; Made to be loved, and lived in.</small></div><div class="hero-image"><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&amp;fit=crop&amp;w=1500&amp;q=85" alt="A sunny edit of everyday wardrobe essentials" /><span>THE EVERYDAY EDIT &nbsp; · &nbsp; NO. 01</span></div></section>
+      <section class="intro"><p>Less, but <em>better.</em></p><i>✳</i><p>Made for the life you <em>actually live.</em></p></section>
+      <section id="shop" class="shop section-wrap"><div class="section-head"><div><p class="eyebrow">Thoughtful, useful, lovely</p><h2>The good things</h2></div><p>A small, considered collection<br />to make everyday a little better.</p></div>
+        <div class="toolbar"><div class="filters" role="group" aria-label="Filter by category"><button class="filter active" data-category="All">Everything</button><button class="filter" data-category="Clothing">Clothing</button><button class="filter" data-category="Accessories">Accessories</button><button class="filter" data-category="Home">Home</button></div><label class="sort-label">Sort <select id="sort"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="name">Name: A to Z</option></select></label></div>
+        <p id="result-count" class="result-count" aria-live="polite"></p><div class="product-grid" id="product-grid"></div><div id="empty-state" class="empty-state hidden"><h3>Nothing here just yet.</h3><p>Try another search or category.</p><button class="button outline" id="reset-filters">See everything</button></div>
+      </section>
+     
+      <section class="newsletter"><p class="eyebrow">A note from Niva</p><h2>Good things in your inbox.</h2><p>New arrivals, little stories, and the occasional treat.</p><form id="newsletter-form"><input id="newsletter-email" type="email" placeholder="Your email address" aria-label="Your email address" required /><button class="button dark">Count me in ↗</button></form><small id="newsletter-message" aria-live="polite"></small></section>
+    </div>
+    <section id="checkout-view" class="checkout-view hidden"></section>
+  </main>
+  <footer><a class="logo" href="#home">niva<span>.</span></a><p>For all the little things<br />that make a day.</p><small>© 2026 Niva Studio · Made with care, in India.</small></footer>
+
+  <div class="backdrop hidden" id="backdrop"></div>
+  <aside class="cart-panel" id="cart-panel" role="dialog" aria-modal="true" aria-label="Shopping bag" aria-hidden="true" inert>
+    <div class="cart-head"><div><p class="eyebrow">Your good things</p><h2>Your bag <small id="bag-count"></small></h2></div><button class="close-button" id="close-cart" aria-label="Close bag">×</button></div>
+    <div class="cart-items" id="cart-items"></div><div class="cart-foot" id="cart-foot"></div>
+  </aside>
+  <dialog id="product-dialog" class="product-dialog"></dialog>
+  <script defer src="js/data/products.js"></script>
+  <script defer src="js/services/currency.js"></script>
+  <script defer src="js/services/storage.js"></script>
+  <script defer src="js/state/cart-store.js"></script>
+  <script defer src="js/components/navbar.js"></script>
+  <script defer src="js/components/product-grid.js"></script>
+  <script defer src="js/components/cart-drawer.js"></script>
+  <script defer src="js/components/product-modal.js"></script>
+  <script defer src="js/pages/checkout.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>
