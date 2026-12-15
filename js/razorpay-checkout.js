@@ -2,7 +2,7 @@
  * Razorpay checkout integration.
  * Set API_BASE to the URL of your deployed Render backend.
  */
-const API_BASE = "https://portfolio-3d-7dpq.onrender.com";
+const API_BASE = "https://portfolio-3d-urj5.onrender.com";
 
 async function startPortfolioPayment(choice) {
   try {
